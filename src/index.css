@@ -1,16 +1,70 @@
+:root {
+  --bg-primary: #1f3b2d;
+  --bg-secondary: #ede8d8;
+  --bg-dark: #12261c;
+  --bg-page: #f8f5ec; /* crem */
+  --bg-card: #fffdf7;
+  --text-primary: #1f3b2d;
+  --text-dark: #25231c;
+  --text-light: #f6f2e4;
+  --accent: #c8702a; /* teracotă */
+  --accent-hover: #a95a1d;
+  --favorite: #b8372f;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  padding: 1rem;
-  font-family: system-ui, sans-serif;
-  color: black;
-  background-color: white;
+  font-family: "Poppins", sans-serif;
 }
 
-h1 {
-  font-weight: 800;
-  font-size: 1.5rem;
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  display: block;
+  text-decoration: none;
+}
+
+.btn-secondary,
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--accent);
+  border: var(--accent);
+}
+
+.text-primary {
+  color: var(--text-primary) !important;
+}
+
+.text-secondary {
+  color: var(--text-dark) !important;
+}
+
+.text-light {
+  color: var(--text-light) !important;
+}
+
+.bg-primary {
+  background-color: var(--bg-primary);
+}
+
+.bg-secondary {
+  background-color: var(--bg-secondary);
+}
+
+.bg-body {
+  background-color: var(--bg-page);
+}
+
+h1,
+h2,
+h3 {
+  font-weight: bold;
 }

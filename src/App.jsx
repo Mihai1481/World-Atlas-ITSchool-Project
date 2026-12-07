@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import { useFetch } from "./hooks/useFetch";
+import { useFetch } from "./utils/hooks/useFetch";
 
 function App() {
   const countrys = useFetch("https://api.restcountries.com/countries/v5?");

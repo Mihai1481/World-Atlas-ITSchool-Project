@@ -17,13 +17,12 @@ export default function Header() {
           <div className="logo d-flex align-items-center gap-3">
             {/* rapuit in link ca totul va duce catre pagina de home */}
             <span class="material-symbols-outlined logo-img">language</span>
-            <div className="logo-text">
+            <div className="logo-text me-4">
               <h3 className="mb-0">Atlas de tari</h3>
               <p className="mb-0">Lumea, pe intelesul tutoror</p>
             </div>
+            <SearchBar></SearchBar>
           </div>
-
-          <SearchBar></SearchBar>
 
           <div className="header-links d-flex justify-content-center align-items-center gap-4">
             <Dropdown>
@@ -84,7 +83,6 @@ export default function Header() {
               </Button>
             </div>
           </div>
-          <input></input>
           <SearchBar></SearchBar>
         </Container>
       </nav>

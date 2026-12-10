@@ -1,4 +1,3 @@
-import Header from "./Header";
 import Container from "react-bootstrap/Container";
 import Button from "react-bootstrap/Button";
 import "./MobileMenu.css";

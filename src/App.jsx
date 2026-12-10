@@ -1,7 +1,6 @@
 import { useState } from "react";
 import "./App.css";
 import { useFetch } from "./utils/hooks/useFetch";
-import MobileMenu from "./components/MobileMenu";
 import Layout from "./components/Layout";
 
 function App() {

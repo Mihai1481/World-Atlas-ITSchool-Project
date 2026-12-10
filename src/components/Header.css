@@ -1,8 +1,12 @@
+.Header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
 .Header nav {
   background-color: var(--bg-primary);
   color: var(--text-light);
-  position: sticky;
-  z-index: 2;
 }
 
 .Header .logo-img {

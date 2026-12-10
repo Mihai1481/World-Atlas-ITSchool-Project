@@ -1,0 +1,30 @@
+.search-input {
+  padding: 8px 16px;
+  width: 350px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-input:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
+}
+
+@media (max-width: 768px) {
+  .search-input {
+    margin: auto;
+    margin-bottom: 15px;
+  }
+}

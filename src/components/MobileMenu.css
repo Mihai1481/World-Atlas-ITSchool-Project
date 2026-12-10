@@ -1,0 +1,27 @@
+.Mobile-menu {
+  background-color: var(--bg-primary);
+  font-size: 1.5rem;
+  position: fixed;
+  z-index: 5;
+}
+
+.Mobile-menu .favorite-btn {
+  background-color: var(--accent);
+  font-size: larger;
+}
+
+.Mobile-menu .favorite-btn:hover,
+.Mobile-menu .favorite-btn:active,
+.Mobile-menu .favorite-btn:focus {
+  background-color: var(--accent-hover);
+}
+
+.Mobile-menu .mobile-menu-list {
+  color: var(--text-links);
+}
+
+.Mobile-menu .list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

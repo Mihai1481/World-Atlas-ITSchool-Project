@@ -5,6 +5,7 @@
   --bg-page: #f8f5ec; /* crem */
   --bg-card: #fffdf7;
   --text-primary: #1f3b2d;
+  --text-links: #7a9a5b;
   --text-dark: #25231c;
   --text-light: #f6f2e4;
   --accent: #c8702a; /* teracotă */
@@ -52,15 +53,15 @@ a {
 }
 
 .bg-primary {
-  background-color: var(--bg-primary);
+  background-color: var(--bg-primary) !important;
 }
 
 .bg-secondary {
-  background-color: var(--bg-secondary);
+  background-color: var(--bg-secondary) !important;
 }
 
 .bg-body {
-  background-color: var(--bg-page);
+  background-color: var(--bg-page) !important;
 }
 
 h1,

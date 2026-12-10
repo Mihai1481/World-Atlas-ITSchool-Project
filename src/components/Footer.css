@@ -1,0 +1,21 @@
+.Footer {
+  background-color: var(--bg-primary);
+  color: var(--text-light);
+}
+
+.Footer .footer-links {
+  color: var(--text-links);
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .Footer .regions {
+    display: none;
+  }
+
+  .footer-bar {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+}

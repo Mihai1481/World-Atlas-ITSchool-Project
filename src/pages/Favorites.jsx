@@ -1,1 +1,5 @@
-export default function Favorites() {}
+import Layout from "../components/Layout";
+
+export default function Favorites() {
+  return <Layout></Layout>;
+}

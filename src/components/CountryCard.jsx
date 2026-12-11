@@ -8,7 +8,7 @@ export default function CountryCard(props) {
 
   return (
     <Card className="h-100">
-      <Link to="/country">
+      <Link to={`/country/${name}`}>
         {imgSrc ? (
           <Card.Img
             variant="top"

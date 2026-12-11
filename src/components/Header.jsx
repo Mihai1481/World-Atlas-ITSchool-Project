@@ -28,10 +28,12 @@ export default function Header() {
           </div>
 
           <div className="header-links d-flex justify-content-center align-items-center gap-4">
-            <div className="btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
-              <span className="material-symbols-outlined">favorite</span>
-              <p className="mb-1">Favorite</p>
-            </div>
+            <Link to="/favorites">
+              <div className="btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
+                <span className="material-symbols-outlined">favorite</span>
+                <p className="mb-1">Favorite</p>
+              </div>
+            </Link>
           </div>
         </Container>
       </nav>
@@ -51,7 +53,6 @@ export default function Header() {
             </Link>
 
             <div className="d-flex align-items-center gap-2">
-              <span className="material-symbols-outlined">favorite</span>
               <Button
                 onClick={() => {
                   setMenuOpen(!menuOpen);

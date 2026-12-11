@@ -83,12 +83,14 @@ export default function MobileMenu({ onClose }) {
           </li>
         </ul>
 
-        <Button
-          variant=""
-          className="text-light favorite-btn d-block w-100 border-top border-light rounded-4 border-opacity-25 mx-auto my-3 p-2"
-        >
-          Favorite
-        </Button>
+        <Link to="/favorites">
+          <Button
+            variant=""
+            className="text-light favorite-btn d-block w-100 border-top border-light rounded-4 border-opacity-25 mx-auto my-3 p-2"
+          >
+            Favorite
+          </Button>
+        </Link>
       </Container>
     </div>
   );

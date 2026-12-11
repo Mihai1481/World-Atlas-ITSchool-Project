@@ -17,7 +17,7 @@ const router = createBrowserRouter([
     element: <Favorites />,
   },
   {
-    path: "/countryId",
+    path: "/country/:countryId",
     element: <CountryDetails />,
   },
   { path: "/region/:name", element: <Home /> },

@@ -25,35 +25,6 @@ export default function Header() {
           </div>
 
           <div className="header-links d-flex justify-content-center align-items-center gap-4">
-            <Dropdown>
-              <Dropdown.Toggle
-                variant="outline-light"
-                className="rounded-4 px-3 py-2 border-opacity-50"
-              >
-                Regiuni
-              </Dropdown.Toggle>
-
-              <Dropdown.Menu
-                variant="dark"
-                className="rounded-4 shadow p-2 mt-2"
-              >
-                <Dropdown.Item className="rounded-3" href="#/action-1">
-                  Europa
-                </Dropdown.Item>
-                <Dropdown.Item className="rounded-3" href="#/action-2">
-                  America
-                </Dropdown.Item>
-                <Dropdown.Item className="rounded-3" href="#/action-3">
-                  Asia
-                </Dropdown.Item>
-                <Dropdown.Item className="rounded-3" href="#/action-4">
-                  Africa
-                </Dropdown.Item>
-                <Dropdown.Item className="rounded-3" href="#/action-5">
-                  Oceania
-                </Dropdown.Item>
-              </Dropdown.Menu>
-            </Dropdown>
             <div className=".btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
               <span class="material-symbols-outlined">favorite</span>
               <p className="mb-1">Favorite</p>

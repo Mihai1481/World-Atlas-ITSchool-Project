@@ -1,0 +1,25 @@
+.btn-region {
+  --bs-btn-color: #212529;
+  --bs-btn-bg: #fff;
+  --bs-btn-border-color: #dee2e6;
+
+  --bs-btn-hover-color: #212529;
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #dee2e6;
+
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #1f4d3a;
+  --bs-btn-active-border-color: #1f4d3a;
+
+  border-radius: 50rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.btn-region:focus {
+  color: #fff;
+  background-color: #1f4d3a;
+  border-color: #1f4d3a;
+  box-shadow: none;
+}

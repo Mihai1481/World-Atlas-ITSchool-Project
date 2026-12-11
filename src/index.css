@@ -6,7 +6,7 @@
   --bg-card: #fffdf7;
   --text-primary: #1f3b2d;
   --text-links: #7a9a5b;
-  --text-dark: #25231c;
+  --text-color: #c8702a;
   --text-light: #f6f2e4;
   --accent: #c8702a; /* teracotă */
   --accent-hover: #a95a1d;
@@ -33,6 +33,13 @@ a {
   text-decoration: none;
 }
 
+/* .btn-primary,
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #1f4d3a !important;
+  border: #1f4d3a !important;
+} */
+
 .btn-secondary,
 .btn-secondary:hover,
 .btn-secondary:focus {
@@ -45,11 +52,15 @@ a {
 }
 
 .text-secondary {
-  color: var(--text-dark) !important;
+  color: var(--text-links) !important;
 }
 
 .text-light {
   color: var(--text-light) !important;
+}
+
+.text-warning {
+  color: var(--text-color) !important;
 }
 
 .bg-primary {

@@ -2,23 +2,13 @@ import { useState } from "react";
 import "./App.css";
 import { useFetch } from "./utils/hooks/useFetch";
 import Layout from "./components/Layout";
+import Home from "./pages/Home";
 
 function App() {
-  const countrys = useFetch("https://api.restcountries.com/countries/v5?");
-
   return (
     <div>
       <Layout>
-        {/* {countrys &&
-        <p>
-            countrys.data.objects.map((country) => {
-              return (
-                <div key={country.uuid}>
-                  <h2>{country.names.official}</h2>
-                </div>
-              );
-        </p>
-        })} */}
+        <Home />
       </Layout>
     </div>
   );

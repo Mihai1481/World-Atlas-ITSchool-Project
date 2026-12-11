@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="Footer">
       <Container className="d-flex flex-column">
         <div className="footer-bar d-flex justify-content-between mt-4">
-          <div className="flex-grow-1">
+          <div className="flex-grow-1 mt-3">
             <h3>Atlas de tari</h3>
 
             <p>

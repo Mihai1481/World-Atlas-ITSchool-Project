@@ -8,13 +8,3 @@
   flex: 1;
   text-align: center;
 }
-/* 
-@media (max-width: 768px) {
-  .Header .nav img {
-    height: 45px;
-  }
-
-  .Layout .Header {
-    background-color: aqua;
-  }
-} */

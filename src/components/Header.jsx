@@ -29,9 +29,9 @@ export default function Header() {
 
           <div className="header-links d-flex justify-content-center align-items-center gap-4">
             <Link to="/favorites">
-              <div className="btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
+              <div className="btn favorite-link d-inline-flex align-items-center gap-2 text-light border border-light border-opacity-25 rounded-3 px-3 py-3">
                 <span className="material-symbols-outlined">favorite</span>
-                <p className="mb-1">Favorite</p>
+                <p className="mb-0">Favorite</p>
               </div>
             </Link>
           </div>
@@ -40,8 +40,6 @@ export default function Header() {
       <nav className="nav mb-view">
         <Container className="d-flex flex-column mb-3">
           <div className="logo d-flex justify-content-between align-items-center p-3 mt-3 mb-1">
-            {/* rapuit in link ca totul va duce catre pagina de home */}
-
             <Link to="/">
               <div className="logo-mb d-flex align-items-center gap-2">
                 <span className="material-symbols-outlined logo-img">

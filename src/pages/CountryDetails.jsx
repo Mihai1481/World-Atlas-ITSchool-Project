@@ -41,11 +41,13 @@ export default function CountryDetails() {
                 <h1 className="display-4 fw-bold text-primary mb-3">
                   {country.names.common}
                 </h1>
-                <p className="text-muted mb-4">{country.names.official}</p>
+                <p className="text-body-secondary mb-4">
+                  {country.names.official}
+                </p>
 
                 <div className="aboutCountry d-flex flex-wrap gap-3 mb-4">
                   <div className="population bg-white border rounded-3 px-3 py-2 flex-fill">
-                    <p className="text-muted text-uppercase small mb-1">
+                    <p className="text-body-secondary text-uppercase small mb-1">
                       Populație
                     </p>
                     <p className="fs-5 fw-bold text-primary mb-0">
@@ -53,7 +55,7 @@ export default function CountryDetails() {
                     </p>
                   </div>
                   <div className="capital bg-white border rounded-3 px-3 py-2 flex-fill">
-                    <p className="text-muted text-uppercase small mb-1">
+                    <p className="text-body-secondary text-uppercase small mb-1">
                       Capitala
                     </p>
                     <p className="fs-5 fw-bold text-primary mb-0">
@@ -61,7 +63,7 @@ export default function CountryDetails() {
                     </p>
                   </div>
                   <div className="surface bg-white border rounded-3 px-3 py-2 flex-fill">
-                    <p className="text-muted text-uppercase small mb-1">
+                    <p className="text-body-secondary text-uppercase small mb-1">
                       Suprafață
                     </p>
                     <p className="fs-5 fw-bold text-primary mb-0">

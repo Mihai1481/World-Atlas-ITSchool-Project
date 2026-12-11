@@ -20,6 +20,7 @@
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
+  background-color: var(--bg-page);
 }
 
 ul {
@@ -31,15 +32,8 @@ ul {
 a {
   display: block;
   text-decoration: none;
-  /* color: var(--text-light); */
+  color: var(--text-light);
 }
-
-/* .btn-primary,
-.btn-primary:hover,
-.btn-primary:focus {
-  background-color: #1f4d3a !important;
-  border: #1f4d3a !important;
-} */
 
 .btn-secondary,
 .btn-secondary:hover,

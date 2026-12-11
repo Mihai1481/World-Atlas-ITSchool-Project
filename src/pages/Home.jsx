@@ -33,7 +33,7 @@ export default function Home() {
               <div className="text-primary fs-3">
                 {countries?.data?.meta?.total ?? 0}
               </div>
-              <p className="mb-0 text-muted">Tari si teritorii</p>
+              <p className="mb-0 text-body-secondary">Tari si teritorii</p>
             </div>
           </section>
           <section
@@ -62,7 +62,7 @@ export default function Home() {
           {countries && <CountryCardList countries={countries.data.objects} />}
           {numberOfCountries < 100 && (
             <Button
-              className="d-flex justify-content-start btn-secondary rounded-3  px-4 py-2 mb-5 mt-1 fw-semibold shadow-sm"
+              className="d-flex justify-content-start btn-secondary rounded-3  px-4 py-2 my-4 ms-3 fw-semibold shadow-sm"
               onClick={() => setNumberOfCountries(numberOfCountries + 25)}
             >
               Afiseaza mai multe

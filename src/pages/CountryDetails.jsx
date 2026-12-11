@@ -1,5 +1,86 @@
+import Button from "react-bootstrap/Button";
+import Container from "react-bootstrap/Container";
 import Layout from "../components/Layout";
+import { getCountry } from "../api/endpoints";
+import { useParams } from "react-router-dom";
+import { Link } from "react-router-dom";
+import "./CountryDetails.css";
 
 export default function CountryDetails() {
-  return <Layout></Layout>;
+  const { countryId } = useParams();
+
+  const result = getCountry(countryId);
+
+  const country = result?.data?.objects?.[0];
+  return (
+    <Layout>
+      <Container>
+        <main className="d-flex flex-column align-items-start mt-4">
+          <Link
+            to="/"
+            className="btn btn-light bg-white border rounded-3 fw-semibold text-primary px-3 py-2 mb-4 homeBtn"
+          >
+            Inapoi la lista
+          </Link>
+          {!country ? (
+            <p>Se incarca...</p>
+          ) : (
+            <div className="country d-flex align-items-center gap-5 mb-5 py-4 text-start">
+              <div className="country-img w-100">
+                <img
+                  alt={`Steagul ${country.names.common}`}
+                  src={country.flag.url_png}
+                  className="w-100 rounded-4 shadow-sm"
+                />
+              </div>
+
+              <div className="countryDetails w-100">
+                <p className="text-warning text-uppercase fw-semibold small mb-2">
+                  {country.region} · {country.subregion}
+                </p>
+                <h1 className="display-4 fw-bold text-primary mb-3">
+                  {country.names.common}
+                </h1>
+                <p className="text-muted mb-4">{country.names.official}</p>
+
+                <div className="aboutCountry d-flex flex-wrap gap-3 mb-4">
+                  <div className="population bg-white border rounded-3 px-3 py-2 flex-fill">
+                    <p className="text-muted text-uppercase small mb-1">
+                      Populație
+                    </p>
+                    <p className="fs-5 fw-bold text-primary mb-0">
+                      {country.population?.toLocaleString("ro-RO")}
+                    </p>
+                  </div>
+                  <div className="capital bg-white border rounded-3 px-3 py-2 flex-fill">
+                    <p className="text-muted text-uppercase small mb-1">
+                      Capitala
+                    </p>
+                    <p className="fs-5 fw-bold text-primary mb-0">
+                      {country.capitals?.[0]?.name}
+                    </p>
+                  </div>
+                  <div className="surface bg-white border rounded-3 px-3 py-2 flex-fill">
+                    <p className="text-muted text-uppercase small mb-1">
+                      Suprafață
+                    </p>
+                    <p className="fs-5 fw-bold text-primary mb-0">
+                      {country.area?.kilometers?.toLocaleString("ro-RO")} km²
+                    </p>
+                  </div>
+                </div>
+
+                <Button
+                  variant="secondary"
+                  className="rounded-3 fw-semibold text-white px-4 py-2"
+                >
+                  Adaugă la favorite
+                </Button>
+              </div>
+            </div>
+          )}
+        </main>
+      </Container>
+    </Layout>
+  );
 }

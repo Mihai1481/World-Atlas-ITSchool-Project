@@ -1,5 +1,6 @@
 import { Container } from "react-bootstrap";
 import "./Footer.css";
+import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
@@ -18,9 +19,9 @@ export default function Footer() {
             <div className="page-navigation">
               <a className="footer-links">Navigare</a>
               <div>
-                <p>Acasa</p>
-                <p>Favorite</p>
-                <p>Regiuni</p>
+                <Link to="/">Acasa</Link>
+                <Link to="/favorites">Favorite</Link>
+                <a href="#allRegions">Regiuni</a>
               </div>
             </div>
 

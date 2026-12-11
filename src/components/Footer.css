@@ -8,6 +8,10 @@
   margin-bottom: 1rem;
 }
 
+#allRegions {
+  scroll-margin-top: 150px;
+}
+
 @media (max-width: 768px) {
   .Footer .regions {
     display: none;

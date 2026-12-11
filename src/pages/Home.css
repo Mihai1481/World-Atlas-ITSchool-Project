@@ -23,3 +23,13 @@
   border-color: #1f4d3a;
   box-shadow: none;
 }
+
+@media (max-width: 768px) {
+  .Main .regions {
+    display: none !important;
+  }
+
+  .Main .hero {
+    margin-bottom: 50px;
+  }
+}

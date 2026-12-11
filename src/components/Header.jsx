@@ -15,18 +15,21 @@ export default function Header() {
       <nav className="nav lg-view w-100">
         <Container className="d-flex justify-content-between align-items-center pt-2 mt-3 mb-3">
           <div className="logo d-flex align-items-center gap-3">
-            {/* rapuit in link ca totul va duce catre pagina de home */}
-            <span class="material-symbols-outlined logo-img">language</span>
-            <div className="logo-text me-4">
-              <h3 className="mb-0">Atlas de tari</h3>
-              <p className="mb-0">Lumea, pe intelesul tutoror</p>
-            </div>
+            <Link to="/" className="logo d-flex align-items-center gap-3">
+              <span className="material-symbols-outlined logo-img">
+                language
+              </span>
+              <div className="logo-text me-4">
+                <h3 className="mb-0">Atlas de tari</h3>
+                <p className="mb-0">Lumea, pe intelesul tutoror</p>
+              </div>
+            </Link>
             <SearchBar></SearchBar>
           </div>
 
           <div className="header-links d-flex justify-content-center align-items-center gap-4">
-            <div className=".btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
-              <span class="material-symbols-outlined">favorite</span>
+            <div className="btn favorite-link d-flex align-items-center gap-2  border border-light border-opacity-25 p-2 rounded-4">
+              <span className="material-symbols-outlined">favorite</span>
               <p className="mb-1">Favorite</p>
             </div>
           </div>
@@ -37,20 +40,24 @@ export default function Header() {
           <div className="logo d-flex justify-content-between align-items-center p-3 mt-3 mb-1">
             {/* rapuit in link ca totul va duce catre pagina de home */}
 
-            <div className="logo-mb d-flex align-items-center gap-2">
-              <span class="material-symbols-outlined logo-img">language</span>
+            <Link to="/">
+              <div className="logo-mb d-flex align-items-center gap-2">
+                <span className="material-symbols-outlined logo-img">
+                  language
+                </span>
 
-              <h3 className="mb-0">Atlas de tari</h3>
-            </div>
+                <h3 className="mb-0">Atlas de tari</h3>
+              </div>
+            </Link>
 
             <div className="d-flex align-items-center gap-2">
-              <span class="material-symbols-outlined">favorite</span>
+              <span className="material-symbols-outlined">favorite</span>
               <Button
                 onClick={() => {
                   setMenuOpen(!menuOpen);
                 }}
               >
-                <span class="material-symbols-outlined">menu</span>
+                <span className="material-symbols-outlined">menu</span>
               </Button>
             </div>
           </div>

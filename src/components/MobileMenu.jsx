@@ -1,32 +1,85 @@
 import Container from "react-bootstrap/Container";
 import Button from "react-bootstrap/Button";
 import "./MobileMenu.css";
+import { Link } from "react-router-dom";
 
-export default function MobileMenu() {
+export default function MobileMenu({ onClose }) {
   return (
     <div className="Mobile-menu min-vh-100 w-100">
       <Container className="">
         <ul className="mobile-menu-list mb-5 ">
           Regiuni
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
-            Europa
-            <span class="material-symbols-outlined ">arrow_forward_ios</span>
+            <Link
+              to="/"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              Toate
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
           </li>
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
-            Asia
-            <span class="material-symbols-outlined ">arrow_forward_ios</span>
+            <Link
+              to="/region/Europe"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              Europa
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
           </li>
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
-            Africa
-            <span class="material-symbols-outlined ">arrow_forward_ios</span>
+            <Link
+              to="/region/Asia"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              Asia
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
           </li>
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
-            America
-            <span class="material-symbols-outlined ">arrow_forward_ios</span>
+            <Link
+              to="/region/Africa"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              Africa
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
           </li>
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
-            Oceania
-            <span class="material-symbols-outlined ">arrow_forward_ios</span>
+            <Link
+              to="/region/Americas"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              America
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
+          </li>
+          <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
+            <Link
+              to="/region/Oceania"
+              onClick={onClose}
+              className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
+            >
+              Oceania
+              <span className="material-symbols-outlined ">
+                arrow_forward_ios
+              </span>
+            </Link>
           </li>
         </ul>
 

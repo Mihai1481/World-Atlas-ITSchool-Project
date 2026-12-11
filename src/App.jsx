@@ -1,16 +1,29 @@
-import { useState } from "react";
 import "./App.css";
-import { useFetch } from "./utils/hooks/useFetch";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Favorites from "./pages/Favorites";
+import Page404 from "./pages/Page404";
+import CountryDetails from "./pages/CountryDetails";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Home />,
+    errorElement: <Page404 />,
+  },
+  {
+    path: "/favorites",
+    element: <Favorites />,
+  },
+  {
+    path: "/countryId",
+    element: <CountryDetails />,
+  },
+  { path: "/region/:name", element: <Home /> },
+]);
 
 function App() {
-  return (
-    <div>
-      <Layout>
-        <Home />
-      </Layout>
-    </div>
-  );
+  return <RouterProvider router={router}></RouterProvider>;
 }
 export default App;

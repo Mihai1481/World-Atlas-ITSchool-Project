@@ -1,26 +1,51 @@
 import Card from "react-bootstrap/Card";
 import { Link } from "react-router-dom";
+import "./CountryCard.css";
 
 export default function CountryCard(props) {
   const { imgSrc, name, capital, population, region, code } = props;
 
   return (
-    <Card className="h-100">
-      <Link to={`/country/${code}`}>
-        <Card.Img
-          variant="top"
-          src={imgSrc}
-          alt={`Steagul ${name}`}
-          style={{ height: "180px", objectFit: "cover" }}
-        />
+    <Card className="country-card h-100 border-0 rounded-4 shadow-sm overflow-hidden">
+      <Link
+        to={`/country/${code}`}
+        className="d-flex flex-column flex-grow-1 text-reset text-decoration-none"
+      >
+        {imgSrc ? (
+          <Card.Img
+            variant="top"
+            src={imgSrc}
+            alt={`Steagul ${name}`}
+            className="card-flag rounded-0"
+          />
+        ) : (
+          <div className="card-flag" style={{ backgroundColor: color }} />
+        )}
 
-        <Card.Body>
-          <Card.Title>{name}</Card.Title>
-          <Card.Text>Capitala este: {capital}</Card.Text>
-          <Card.Text>Populatie: {population}</Card.Text>
-          <Card.Text>Continentul este: {region}</Card.Text>
+        <Card.Body className="pb-0">
+          <Card.Title className="fs-4 fw-bold text-primary mb-2">
+            {name}
+          </Card.Title>
+          <p className="text-muted small mb-1">Capitală: {capital}</p>
+          <p className="text-muted small mb-3">
+            Populație: {population?.toLocaleString("ro-RO")}
+          </p>
         </Card.Body>
       </Link>
+
+      <div className="d-flex justify-content-between align-items-center px-3 pb-3">
+        <span className="badge rounded-pill bg-secondary-subtle text-primary fw-semibold px-3 py-2">
+          {region}
+        </span>
+
+        <button
+          type="button"
+          className="btn btn-link p-0 border-0 text-muted text-decoration-none"
+          aria-label="Adaugă la favorite"
+        >
+          <span className="material-symbols-outlined fs-5">favorite</span>
+        </button>
+      </div>
     </Card>
   );
 }

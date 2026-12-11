@@ -1,3 +1,7 @@
+.Main {
+  background-color: var(--bg-page);
+}
+
 .btn-region {
   --bs-btn-color: #212529;
   --bs-btn-bg: #fff;

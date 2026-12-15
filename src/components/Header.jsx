@@ -70,6 +70,7 @@ export default function Header() {
         <MobileMenu
           onClose={() => {
             setMenuOpen(false);
+            window.scrollTo(0, 0);
           }}
         ></MobileMenu>
       )}

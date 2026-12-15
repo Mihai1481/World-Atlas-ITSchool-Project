@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 export default function MobileMenu({ onClose }) {
   return (
-    <div className="Mobile-menu min-vh-100 w-100">
+    <div className="Mobile-menu">
       <Container className="">
         <ul className="mobile-menu-list mb-5 ">
           Regions
@@ -83,7 +83,7 @@ export default function MobileMenu({ onClose }) {
           </li>
         </ul>
 
-        <Link to="/favorites">
+        <Link to="/favorites" onClick={onClose}>
           <Button
             variant=""
             className="text-light favorite-btn d-block w-100 border-top border-light rounded-4 border-opacity-25 mx-auto my-3 p-2"

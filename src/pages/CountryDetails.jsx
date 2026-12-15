@@ -5,13 +5,24 @@ import { getCountry } from "../api/endpoints";
 import { useParams } from "react-router-dom";
 import { Link } from "react-router-dom";
 import "./CountryDetails.css";
+import { useContext } from "react";
+import { addToFavorites } from "../store/actions";
+import { FavoritesContext } from "../store/context";
 
 export default function CountryDetails() {
   const { countryId } = useParams();
 
+  const { favoritesDispatch } = useContext(FavoritesContext);
+
   const result = getCountry(countryId);
 
   const country = result?.data?.objects?.[0];
+
+  function handleAddToFavorites(country) {
+    const actionResult = addToFavorites(country);
+    favoritesDispatch(actionResult);
+  }
+
   return (
     <Layout>
       <Container>
@@ -75,6 +86,12 @@ export default function CountryDetails() {
                 <Button
                   variant="secondary"
                   className="rounded-3 fw-semibold text-white px-4 py-2"
+                  onClick={() => {
+                    handleAddToFavorites({
+                      ...country,
+                      id: countryId,
+                    });
+                  }}
                 >
                   Adaugă la favorite
                 </Button>

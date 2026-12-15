@@ -8,14 +8,14 @@ export default function MobileMenu({ onClose }) {
     <div className="Mobile-menu min-vh-100 w-100">
       <Container className="">
         <ul className="mobile-menu-list mb-5 ">
-          Regiuni
+          Regions
           <li className="list-item text-light border-bottom border-light border-opacity-25 py-3">
             <Link
               to="/"
               onClick={onClose}
               className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
             >
-              Toate
+              All
               <span className="material-symbols-outlined ">
                 arrow_forward_ios
               </span>
@@ -27,7 +27,7 @@ export default function MobileMenu({ onClose }) {
               onClick={onClose}
               className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
             >
-              Europa
+              Europe
               <span className="material-symbols-outlined ">
                 arrow_forward_ios
               </span>
@@ -63,7 +63,7 @@ export default function MobileMenu({ onClose }) {
               onClick={onClose}
               className="d-flex justify-content-between align-items-center w-100 text-reset text-decoration-none"
             >
-              America
+              Americas
               <span className="material-symbols-outlined ">
                 arrow_forward_ios
               </span>
@@ -88,7 +88,7 @@ export default function MobileMenu({ onClose }) {
             variant=""
             className="text-light favorite-btn d-block w-100 border-top border-light rounded-4 border-opacity-25 mx-auto my-3 p-2"
           >
-            Favorite
+            Favorites
           </Button>
         </Link>
       </Container>

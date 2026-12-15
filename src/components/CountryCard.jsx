@@ -1,9 +1,26 @@
 import Card from "react-bootstrap/Card";
 import { Link } from "react-router-dom";
 import "./CountryCard.css";
+import { useContext } from "react";
+import { FavoritesContext } from "../store/context";
+import { addToFavorites, removeFromFavorites } from "../store/actions";
 
 export default function CountryCard(props) {
-  const { imgSrc, name, capital, population, region, code } = props;
+  const { imgSrc, name, capital, population, region, code, country } = props;
+
+  const { favoritesState, favoritesDispatch } = useContext(FavoritesContext);
+
+  const isFavorite = favoritesState.countries.find((favorite) => {
+    return favorite.id === code;
+  });
+
+  function handleToggleFavorite() {
+    if (isFavorite) {
+      favoritesDispatch(removeFromFavorites(code));
+    } else {
+      favoritesDispatch(addToFavorites({ ...country, id: code }));
+    }
+  }
 
   return (
     <Card className="country-card h-100 border-0 rounded-4 shadow-sm overflow-hidden">
@@ -15,20 +32,20 @@ export default function CountryCard(props) {
           <Card.Img
             variant="top"
             src={imgSrc}
-            alt={`Steagul ${name}`}
+            alt={`Flag of ${name}`}
             className="card-flag rounded-0"
           />
         ) : (
-          <div className="card-flag" style={{ backgroundColor: color }} />
+          <div className="card-flag" />
         )}
 
         <Card.Body className="pb-0 d-flex flex-column align-items-start ms-3">
           <Card.Title className="fs-4 fw-bold text-primary mb-2">
             {name}
           </Card.Title>
-          <p className="text-body-secondary small mb-1">Capitala: {capital}</p>
+          <p className="text-body-secondary small mb-1">Capital: {capital}</p>
           <p className="text-body-secondary small mb-3">
-            Populație: {population?.toLocaleString("ro-RO")}
+            Population: {population?.toLocaleString("en-US")}
           </p>
         </Card.Body>
       </Link>
@@ -41,9 +58,21 @@ export default function CountryCard(props) {
         <button
           type="button"
           className="btn btn-link p-0 border-0 text-body-secondary text-decoration-none"
-          aria-label="Adaugă la favorite"
+          aria-label={
+            isFavorite ? "Remove from favorites" : "Add to favorites"
+          }
+          onClick={handleToggleFavorite}
         >
-          <span className="material-symbols-outlined fs-5">favorite</span>
+          {isFavorite ? (
+            <span
+              className="material-icons fs-5"
+              style={{ color: "var(--favorite)" }}
+            >
+              favorite
+            </span>
+          ) : (
+            <span className="material-symbols-outlined fs-5">favorite</span>
+          )}
         </button>
       </div>
     </Card>

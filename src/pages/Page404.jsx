@@ -8,9 +8,9 @@ export default function Page404() {
         to="/"
         className="btn btn-light bg-white border rounded-3 fw-semibold text-primary px-3 py-2 mb-4 homeBtn"
       >
-        Inapoi la lista
+        Back to list
       </Link>
-      <h1>PAGE404</h1>
+      <h1>Page not found</h1>
     </Layout>
   );
 }

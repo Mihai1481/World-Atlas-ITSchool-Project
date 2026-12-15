@@ -2,7 +2,6 @@ import Container from "react-bootstrap/Container";
 import { Link } from "react-router-dom";
 import SearchBar from "./SearchBar";
 import "./Header.css";
-import { Dropdown } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import { useState } from "react";
 import MobileMenu from "./MobileMenu";
@@ -20,8 +19,8 @@ export default function Header() {
                 language
               </span>
               <div className="logo-text me-4">
-                <h3 className="mb-0">Atlas de tari</h3>
-                <p className="mb-0">Lumea, pe intelesul tutoror</p>
+                <h3 className="mb-0">Country Atlas</h3>
+                <p className="mb-0">The world, made simple for everyone</p>
               </div>
             </Link>
             <SearchBar></SearchBar>
@@ -31,7 +30,7 @@ export default function Header() {
             <Link to="/favorites">
               <div className="btn favorite-link d-inline-flex align-items-center gap-2 text-light border border-light border-opacity-25 rounded-3 px-3 py-3">
                 <span className="material-symbols-outlined">favorite</span>
-                <p className="mb-0">Favorite</p>
+                <p className="mb-0">Favorites</p>
               </div>
             </Link>
           </div>
@@ -46,12 +45,15 @@ export default function Header() {
                   language
                 </span>
 
-                <h3 className="mb-0">Atlas de tari</h3>
+                <h3 className="mb-0">Country Atlas</h3>
               </div>
             </Link>
 
             <div className="d-flex align-items-center gap-2">
               <Button
+                variant=""
+                className="menu-btn"
+                aria-label="Menu"
                 onClick={() => {
                   setMenuOpen(!menuOpen);
                 }}

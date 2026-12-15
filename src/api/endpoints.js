@@ -12,3 +12,11 @@ export function getCountry(countryId) {
 
   return useFetch(url);
 }
+
+export function searchCountries(query) {
+  const url = query
+    ? `https://api.restcountries.com/countries/v5/name?q=${encodeURIComponent(query)}&limit=6`
+    : null;
+
+  return useFetch(url);
+}

@@ -15,13 +15,13 @@ export default function Favorites() {
         <Container>
           <section className="hero d-flex justify-content-between align-items-end">
             <div className="d-flex flex-column align-items-start mt-5">
-              <p className="text-warning mb-0">COLECȚIA TA</p>
-              <h1 className="text-primary">Țările tale favorite.</h1>
+              <p className="text-warning mb-0">YOUR COLLECTION</p>
+              <h1 className="text-primary">Your favorite countries.</h1>
             </div>
 
             <div>
               <div className="text-primary fs-3">{countries.length}</div>
-              <p className="mb-0 text-body-secondary">Țări salvate</p>
+              <p className="mb-0 text-body-secondary">Saved countries</p>
             </div>
           </section>
 
@@ -30,7 +30,7 @@ export default function Favorites() {
               <CountryCardList countries={countries} />
             ) : (
               <p className="text-body-secondary">
-                Nu ai adăugat încă nicio țară la favorite.
+                You haven't added any countries to favorites yet.
               </p>
             )}
           </div>

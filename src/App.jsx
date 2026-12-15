@@ -2,7 +2,6 @@ import { useReducer } from "react";
 import "./App.css";
 import { FavoritesContext } from "./store/context";
 import { favoritesReducer, initialState } from "./store/reducer";
-import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Favorites from "./pages/Favorites";
@@ -32,7 +31,6 @@ function App() {
     initialState,
   );
 
-  //cream obiectul ce va fi pasat ca valoare contextului
   const favoritesContextValue = {
     favoritesState: favoritesState,
     favoritesDispatch: favoritesDispatch,
